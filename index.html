@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Photo Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>AI Photo Generator</h1>
+        <div class="card">
+            <textarea id="prompt" placeholder="Describe your image idea..."></textarea>
+            <div class="options">
+                <select id="style">
+                    <option value="realistic">Realistic</option>
+                    <option value="anime">Anime</option>
+                    <option value="cartoon">Cartoon</option>
+                    <option value="cyberpunk">Cyberpunk</option>
+                </select>
+                <select id="size">
+                    <option value="512">512x512</option>
+                    <option value="768">768x768</option>
+                    <option value="1024">1024x1024</option>
+                </select>
+            </div>
+            <button id="generate">Generate Image</button>
+            <div id="loading" class="hidden">
+                <div class="spinner"></div>
+                <p>Generating your image...</p>
+            </div>
+            <div id="result" class="hidden">
+                <img id="generatedImage" src="" alt="Generated Image">
+                <button id="download">Download Image</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
